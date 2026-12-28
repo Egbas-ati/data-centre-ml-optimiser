@@ -1,0 +1,5 @@
+[project]
+name="data-centre-ml-optimiser"
+version="1.0.0"
+description="Data centre thermal, optimisation and ML screening model"
+requires-python=">=3.10"
