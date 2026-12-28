@@ -2,6 +2,13 @@
 
 ![Hero](assets/hero.svg)
 
+**Watch narrated HD presentation**
+
+
+https://github.com/user-attachments/assets/ac37d6f1-ae3e-4707-8cdc-18905498b7c0
+
+
+
 **▶ Watch the narrated HD project presentation** — `assets/narrated_hd.mp4` (professional narration; illustrative render, not a real plant).
 
 By **Atigbi Egbaseimokumor** — Marine, Renewable Energy & Energy Data Engineer, Crewe, UK.
